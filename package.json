@@ -11,8 +11,8 @@
     "type:check": "tsc --noEmit"
   },
   "dependencies": {
-    "@babel/standalone": "^8.1.1",
-    "@icons-pack/react-simple-icons": "^13.15.1",
+    "@babel/standalone": "^8.1.7",
+    "@icons-pack/react-simple-icons": "^13.16.0",
     "@monaco-editor/react": "^4.7.0",
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
@@ -20,30 +20,29 @@
     "clsx": "^2.1.1",
     "delaunator": "^5.1.0",
     "earcut": "^3.2.4",
-    "lucide-react": "^1.68.0",
-    "monaco-editor": "^0.56.0",
-    "next": "^16.4.5",
+    "lucide-react": "^1.91.0",
+    "monaco-editor": "^0.58.0",
+    "next": "^16.5.1",
     "polygon-clipping": "^0.15.7",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-intersection-observer": "^11.0.1",
     "react-toastify": "^11.2.0",
-    "three": "^0.185.1",
+    "three": "^0.187.0",
     "three-stdlib": "^2.36.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.5",
-    "@tailwindcss/postcss": "^4.3.4",
+    "@biomejs/biome": "^2.6.11",
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/babel__standalone": "^7.1.9",
-    "@types/earcut": "^3.2.4",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@types/three": "^0.185.4",
+    "@types/three": "^0.187.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
-    "postcss": "^8.5.32",
-    "tailwindcss": "^4.3.4",
+    "lint-staged": "^17.7.0",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2"
   },
   "lint-staged": {
@@ -54,5 +53,5 @@
   "engines": {
     "node": "26.x"
   },
-  "packageManager": "pnpm@11.28.9"
+  "packageManager": "pnpm@11.29.1"
 }

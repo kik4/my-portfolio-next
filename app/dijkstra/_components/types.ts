@@ -21,9 +21,4 @@ export interface DijkstraStep {
 }
 
 export type Mode =
-  | "add-node"
-  | "add-edge"
-  | "delete"
-  | "move"
-  | "set-start"
-  | "set-end";
+  "add-node" | "add-edge" | "delete" | "move" | "set-start" | "set-end";

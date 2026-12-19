@@ -128,9 +128,7 @@ export interface OutlineStroke {
 }
 
 export type InterpolationMode =
-  | "rbf-gaussian"
-  | "rbf-gaussian-regularized"
-  | "linear-delaunay";
+  "rbf-gaussian" | "rbf-gaussian-regularized" | "linear-delaunay";
 
 export interface FaceModel {
   polygons: Polygon[];
